@@ -1,0 +1,42 @@
+.group1{
+    background-color: #e5e5e5;
+    width: 280px;
+    height: 428px;
+    text-align: center;
+    border-radius: 14px;
+    padding-top: 7px;
+    margin-bottom: 30px;
+}
+.block{
+    padding: 8px;
+    background-color: burlywood;
+    border-radius: 14px;
+}
+.seller{
+    color: #003459;
+    font-size: 30px;
+}
+.text{
+    margin-left: 260px;
+}
+.images{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 50px;
+}
+.all{
+    width: 151px;
+    height: 44px;
+    border-radius: 57px;
+    border: 1px solid #003459;
+    color: #003459;
+    margin-right: 260px;
+    background-color: white;
+}
+.abc{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}

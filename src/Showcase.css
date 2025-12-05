@@ -1,0 +1,24 @@
+.new{
+    margin-top: 100px;
+    margin-left: 100px;
+}
+.color{
+    color: #003459;
+    margin-left: 100px;
+    font-size: 24px;
+    font-family: SVN-Gilroy ,sans-serif;
+}
+.more{
+    width: 151px;
+    height: 44px;
+    border-radius: 57px;
+    border: 1px solid #003459;
+    color: #003459;
+    margin-right: 100px;
+    background-color: white;
+}
+.ab{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
